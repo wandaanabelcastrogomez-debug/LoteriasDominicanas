@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loterías Dominicanas RD</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="hero">
+    <nav class="nav">
+        <a class="brand" href="#">🎱 Loterías <b>RD</b></a>
+        <span class="live-pill">🟢 Resultados automáticos</span>
+    </nav>
+
+    <div class="hero-content">
+        <p class="eyebrow">REPÚBLICA DOMINICANA · RESULTADOS</p>
+        <h1>¡Los números que<br><span>estás esperando!</span></h1>
+        <p class="hero-copy">
+            Consulta sorteos dominicanos y americanos
+            en un solo lugar.
+        </p>
+
+        <button id="refreshBtn" class="btn btn-light">
+            ↻ Actualizar resultados
+        </button>
+        <p id="updatedAt">Conectando...</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="stats">
+        <article class="stat-card">
+            <span>🎯</span>
+            <div>
+                <strong id="totalCount">0</strong>
+                <small>Sorteos cargados</small>
+            </div>
+        </article>
+
+        <article class="stat-card">
+            <span>🏆</span>
+            <div>
+                <strong id="verifiedCount">0</strong>
+                <small>Resultados verificados</small>
+            </div>
+        </article>
+
+        <article class="stat-card">
+            <span>🕒</span>
+            <div>
+                <strong>20 s</strong>
+                <small>Actualización automática</small>
+            </div>
+        </article>
+    </section>
+
+    <section class="toolbar">
+        <div>
+            <p class="eyebrow dark-eyebrow">TABLERO DE RESULTADOS</p>
+            <h2>Resultados recientes</h2>
+        </div>
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Buscar lotería..."
+        >
+    </section>
+
+    <div class="filters">
+        <button class="filter active" data-filter="todas">Todas</button>
+        <button class="filter" data-filter="dominicanas">🇩🇴 Dominicanas</button>
+        <button class="filter" data-filter="americanas">🇺🇸 Americanas</button>
+    </div>
+
+    <div id="message">Cargando resultados...</div>
+
+    <section id="results" class="results-grid"></section>
+
+    <section class="history-panel">
+        <div>
+            <h2>Buscar por fecha</h2>
+            <p>Consulta resultados de días anteriores.</p>
+        </div>
+
+        <div class="history-controls">
+            <input type="date" id="dateInput">
+            <button id="dateBtn" class="btn btn-primary">
+                Buscar fecha
+            </button>
+        </div>
+    </section>
+
+    <section class="notice">
+        <h3>Información importante</h3>
+        <p>
+            Los resultados son informativos. Confirma siempre
+            los números con la empresa oficial antes de reclamar
+            cualquier premio. No se reciben apuestas.
+        </p>
+        <p>
+            Fuente de datos:
+            <a href="https://rdlotto.com/" target="_blank">
+                RDLotto
+            </a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    Loterías Dominicanas RD © 2026
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
